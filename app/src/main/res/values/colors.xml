@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page">#F2F3F5</color>
+    <!-- The launcher icon's pink, also used for notifications. -->
+    <color name="brand">#E02D55</color>
+</resources>
