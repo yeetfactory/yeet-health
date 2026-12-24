@@ -86,6 +86,10 @@ Then run `./gradlew :app:assembleRelease`.
 
 ## License
 
-Yeet Health is released under the [PolyForm Shield License 1.0.0](LICENSE). You can use, change and share it, but not to compete with it.
+Copyright (C) 2026 yeetfactory.
+
+Yeet Health is open source, under the [GNU General Public License v3.0](LICENSE). You can use, change and share it. If you share a changed version, share its source code under the same license.
+
+The license doesn't cover the Yeet Health name or logo.
 
 Its fonts are [Fraunces](https://github.com/undercasetype/Fraunces) and [Bricolage Grotesque](https://github.com/ateliertriay/bricolage), under the SIL Open Font License. Their licences are in [third_party](third_party).
